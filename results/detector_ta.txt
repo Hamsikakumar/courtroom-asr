@@ -1,0 +1,38 @@
+===== DETECTOR (ta) =====
+utterances: 300
+corpus WER: 0.755
+median decode time: 5.9s (median audio length 11.6s)
+Spearman (predicted vs true WER): 0.543
+AUROC, detector:            0.755
+AUROC, avg_logprob alone:   0.652
+
+===== REMAINING WER AFTER REVIEWING TOP X% =====
+ 10% -> random 0.680 | logprob 0.672 | detector 0.592 | oracle 0.571 | gap to oracle closed: 80%
+ 20% -> random 0.604 | logprob 0.599 | detector 0.505 | oracle 0.466 | gap to oracle closed: 72%
+ 30% -> random 0.529 | logprob 0.539 | detector 0.434 | oracle 0.379 | gap to oracle closed: 63%
+ 50% -> random 0.378 | logprob 0.407 | detector 0.297 | oracle 0.235 | gap to oracle closed: 57%
+
+===== BOOTSTRAP 95% CI (positive = detector better) =====
+ 10% | vs random: +0.088 [+0.053, +0.127] | vs logprob: +0.082 [+0.045, +0.123]
+ 20% | vs random: +0.100 [+0.064, +0.138] | vs logprob: +0.096 [+0.054, +0.140]
+ 30% | vs random: +0.096 [+0.063, +0.132] | vs logprob: +0.106 [+0.064, +0.152]
+ 50% | vs random: +0.082 [+0.057, +0.108] | vs logprob: +0.111 [+0.068, +0.158]
+AUROC gain over logprob: +0.105 [+0.034, +0.175]
+
+===== FEATURE IMPORTANCE (random forest) =====
+mean_avg_logprob        0.468
+max_compression_ratio   0.255
+hyp_words               0.098
+min_avg_logprob         0.052
+words_per_sec           0.046
+duration_s              0.043
+max_no_speech_prob      0.024
+n_segments              0.014
+
+===== ABLATION (AUROC | remaining WER at 20% and 30% review) =====
+logprob features only      AUROC 0.662 | 20%: 0.544 | 30%: 0.477
+logprob + no-speech        AUROC 0.650 | 20%: 0.538 | 30%: 0.473
+length/repetition only     AUROC 0.682 | 20%: 0.510 | 30%: 0.447
+all features               AUROC 0.755 | 20%: 0.505 | 30%: 0.434
+
+saved results/selective_review_ta.png and results/selective_review_curve_ta.csv

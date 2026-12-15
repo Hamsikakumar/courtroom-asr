@@ -1,0 +1,31 @@
+# environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+.vscode/
+
+# VS Code extension files (not part of this project)
+.github/modernize/
+
+# paper drafts and slides (ask your guide before publishing)
+paper/
+*.pptx
+*.docx
+*.pdf
+
+# generated files (recreate with the scripts, see README)
+models/
+data/fleurs_*_train_text.txt
+*.bak
+
+# personal audio recordings
+data/courtroom/en/
+data/courtroom/ta/
+data/fresh/
+
+# OS files
+.DS_Store
+Thumbs.db

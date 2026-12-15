@@ -1,0 +1,64 @@
+adjourn
+adjournment
+anticipatory bail
+bail
+bail bond
+surety
+remand
+judicial custody
+cross-examination
+examination in chief
+re-examination
+affidavit
+sworn in
+oath
+perjury
+hearsay
+testimony
+deposition
+dying declaration
+first information report
+charge sheet
+final report
+summons
+subpoena
+warrant
+writ petition
+habeas corpus
+injunction
+permanent injunction
+interim order
+stay order
+ex parte
+jurisdiction
+want of jurisdiction
+petitioner
+respondent
+plaintiff
+defendant
+complainant
+accused
+prosecution
+defense counsel
+advocate
+magistrate
+tribunal
+district court
+high court
+supreme court
+appeal
+judgment
+verdict
+acquittal
+conviction
+contempt of court
+objection
+sustained
+overruled
+forensic expert
+interpreter
+settlement
+costs
+bench
+statute
+ordinance
